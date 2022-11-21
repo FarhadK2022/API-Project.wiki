@@ -1,6 +1,7 @@
 Don'tBnb, an Airbnb clone.
 
 Implemented Features:
+*  Sign Up, Log In, and Demo User
 *  Spots CRUD
 *  Reviews CRD
 
