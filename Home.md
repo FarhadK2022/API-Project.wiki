@@ -1,1 +1,7 @@
-Welcome to the API-Project wiki!
+# Welcome to the Airbnb clone Wiki!
+
+## API Documentation
+
+## Database Schema
+
+## Feature List
